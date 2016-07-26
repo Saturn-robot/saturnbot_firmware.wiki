@@ -1,1 +1,11 @@
-Welcome to the Hardwares_driver wiki!
+# 概述
+
+在ROS中，有一个十分重要的部分——基础控制器(base_controller)，它是唯一能够有效控制机器人的方法。它能够直接和你的机器人的电子设备通信。然而在ROS内部并没有提供标准的基础控制器(base_controller)，因此我们必须针对某个机器人相应的硬件来设计基础控制器(base_controller)。一般情况下，基础控制器涉及到的硬件主要包括执行机构(actuator)、传感器(sensor)等电子设备。
+
+# 执行机构(actuator)
+
+机器人的执行机构涉及到的硬件比较丰富，包括传统的直流电动机、齿轮直流电动机、步进电动机、伺服机，更高级的有线性执行器(DC linear actuator)、线性SMA等等。
+
+# 传感器(sensor)
+
+传感器的种类就更加繁多了，这里就不一一列举了。
